@@ -1,0 +1,18 @@
+"""Central configuration for TransitOpt."""
+from datetime import date
+
+BERLIN_PREFIX = "de:11000:"
+BERLIN_BBOX = (52.30, 52.70, 13.00, 13.80)
+
+
+TRANSFER_PENALTY_SEC = 300          
+DEFAULT_SERVICE_DATE = date(2026, 12, 2)
+DEFAULT_WINDOW_START = "08:00:00"
+DEFAULT_WINDOW_END = "08:59:59"
+
+DEFAULT_HUB_COUNT = 282
+DEFAULT_RUNTIMES_MIN = [6, 8, 10, 12]
+CORRIDOR_A_NAME = "Westkreuz"
+CORRIDOR_B_NAME = "Neu-Westend"
+
+BETWEENNESS_SAMPLE_K = 200
